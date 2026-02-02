@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory | Rajasthan Health Dept</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <!-- Top Strip -->
+    <div class="gov-top-strip">
+        <div class="container">
+            <div><span style="font-weight: 600; color: #FF9933;">राजस्थान सरकार</span> | Government of Rajasthan</div>
+            <div class="gov-links">
+                <a href="#">Skip to Content</a>
+                <a href="#">Hindi</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rajasthan Govt Header -->
+    <header class="gov-header">
+        <div class="header-container">
+            <div class="logo-block">
+                <svg class="emblem-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" fill="#f8f8f8" stroke="#003366" stroke-width="2" />
+                    <path d="M50 20v60M20 50h60" stroke="#003366" stroke-width="4" />
+                    <text x="50" y="55" font-family="Arial" font-size="12" text-anchor="middle" fill="#003366">GOV
+                        RJ</text>
+                </svg>
+                <div class="gov-text">
+                    <h2>चिकित्सा, स्वास्थ्य एवं परिवार कल्याण विभाग</h2>
+                    <h1>Department of Medical, Health & Family Welfare</h1>
+                    <div class="dept-name">Govt. of Rajasthan</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="/"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path
+                                d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+                        </svg> डेशबोर्ड (Dashboard)</a></li>
+                <li><a href="/hospitals"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
+                                clip-rule="evenodd" />
+                        </svg> अस्पताल (Hospitals)</a></li>
+                <li><a href="/inventory" class="active"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.761 2.156 18 5.002 18h9.996c2.846 0 4.186-3.239 2.15-5.12l-4-4a1 1 0 01-.293-.707V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a4 4 0 00-2.293.098l.97-1.069a3 3 0 00.151-2.05L8.995 8.172z"
+                                clip-rule="evenodd" />
+                        </svg> इन्वेंटरी (Inventory)</a></li>
+                <li><a href="/forecast"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 0l-2 2a1 1 0 101.414 1.414L8 10.414l1.293 1.293a1 1 0 001.414 0l4-4z"
+                                clip-rule="evenodd" />
+                        </svg> पूर्वानुमान (Forecast)</a></li>
+                <li><a href="/redistribution"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path
+                                d="M8 5a1 1 0 100 2h5.586l-1.293 1.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L13.586 5H8zM12 15a1 1 0 100-2H6.414l1.293-1.293a1 1 0 10-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L6.414 15H12z" />
+                        </svg> वितरण (Redistribution)</a></li>
+                <li><a href="/alerts"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
+                                clip-rule="evenodd" />
+                        </svg> अलर्ट (Alerts)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="page-header">
+            <div>
+                <h1 style="color: #003366;">Medical Stock Inventory</h1>
+                <div class="breadcrumbs">Rajasthan > Inventory Management</div>
+            </div>
+            <div class="actions">
+                <button class="btn btn-primary" style="background:#059669;">Import e-Aushadhi Data</button>
+            </div>
+        </div>
+
+        <!-- Inventory Summary Stats -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div style="font-size:12px; color:#666;">TOTAL MEDICINES</div>
+                <div class="stat-value" style="color:#003366; font-size:28px;">158</div>
+            </div>
+            <div class="stat-card" style="border-left: 5px solid #059669;">
+                <div style="font-size:12px; color:#059669;">ADEQUATE</div>
+                <div class="stat-value" style="color:#059669; font-size:28px;" id="adequate-count">--</div>
+            </div>
+            <div class="stat-card" style="border-left: 5px solid #FF9933;">
+                <div style="font-size:12px; color:#D97706;">LOW STOCK</div>
+                <div class="stat-value" style="color:#D97706; font-size:28px;" id="low-count">--</div>
+            </div>
+            <div class="stat-card" style="border-left: 5px solid #DC2626;">
+                <div style="font-size:12px; color:#DC2626;">CRITICAL</div>
+                <div class="stat-value" style="color:#DC2626; font-size:28px;" id="critical-count">--</div>
+            </div>
+        </div>
+
+        <!-- Inventory List -->
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">Stock Levels (वर्तमान स्टॉक)</div>
+                <div style="display: flex; gap: 10px;">
+                    <button class="btn btn-outline" style="font-size:12px;">Filter by District</button>
+                    <button class="btn btn-outline" style="font-size:12px;">Export XLS</button>
+                </div>
+            </div>
+            <div class="table-container">
+                <table class="gov-table">
+                    <thead>
+                        <tr>
+                            <th>Medicine Name</th>
+                            <th>Category</th>
+                            <th>Current Stock</th>
+                            <th>Avg Daily Demand</th>
+                            <th>Days of Stock</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventory-table-body">
+                        <!-- Populated by JS -->
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <footer class="gov-footer">
+        <div class="footer-bottom">
+            © 2024 Medical & Health Department, Government of Rajasthan.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async function() {
+            const response = await fetch('/api/medicines');
+            const medicines = await response.json();
+            
+            document.getElementById('adequate-count').textContent = medicines.filter(m => m.status === 'Adequate').length;
+            document.getElementById('low-count').textContent = medicines.filter(m => m.status === 'Low').length;
+            document.getElementById('critical-count').textContent = medicines.filter(m => m.status === 'Critical').length;
+            
+            const tbody = document.getElementById('inventory-table-body');
+            tbody.innerHTML = medicines.map(m => `
+                <tr>
+                    <td><strong>${m.name}</strong></td>
+                    <td>${m.category}</td>
+                    <td>${m.current_stock.toLocaleString()}</td>
+                    <td>${m.avg_daily_demand}</td>
+                    <td>${m.days_of_stock}</td>
+                    <td>
+                        <span class="badge" style="background:${m.status === 'Critical' ? '#FEF2F2' : m.status === 'Low' ? '#FFFBEB' : '#ECFDF5'}; color:${m.status === 'Critical' ? '#DC2626' : m.status === 'Low' ? '#D97706' : '#059669'}; padding:2px 8px; border-radius:4px; font-size:11px;">
+                            ${m.status}
+                        </span>
+                    </td>
+                </tr>
+            `).join('');
+        });
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redistribution | Rajasthan Health Dept</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+</head>
+
+<body>
+    <!-- Top Strip -->
+    <div class="gov-top-strip">
+        <div class="container">
+            <div><span style="font-weight: 600; color: #FF9933;">राजस्थान सरकार</span> | Government of Rajasthan</div>
+            <div class="gov-links">
+                <a href="#">Hindi</a>
+            </div>
+        </div>
+    </div>
+
+    <header class="gov-header">
+        <div class="header-container">
+            <div class="logo-block">
+                <svg class="emblem-img" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" fill="#f8f8f8" stroke="#003366" stroke-width="2" />
+                    <path d="M50 20v60M20 50h60" stroke="#003366" stroke-width="4" />
+                    <text x="50" y="55" font-family="Arial" font-size="12" text-anchor="middle" fill="#003366">GOV
+                        RJ</text>
+                </svg>
+                <div class="gov-text">
+                    <h2>चिकित्सा, स्वास्थ्य एवं परिवार कल्याण विभाग</h2>
+                    <h1>Department of Medical, Health & Family Welfare</h1>
+                    <div class="dept-name">Govt. of Rajasthan</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="nav-container">
+            <ul class="nav-menu">
+                <li><a href="/"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path
+                                d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z" />
+                        </svg> डेशबोर्ड (Dashboard)</a></li>
+                <li><a href="/hospitals"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z"
+                                clip-rule="evenodd" />
+                        </svg> अस्पताल (Hospitals)</a></li>
+                <li><a href="/inventory"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.761 2.156 18 5.002 18h9.996c2.846 0 4.186-3.239 2.15-5.12l-4-4a1 1 0 01-.293-.707V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a4 4 0 00-2.293.098l.97-1.069a3 3 0 00.151-2.05L8.995 8.172z"
+                                clip-rule="evenodd" />
+                        </svg> इन्वेंटरी (Inventory)</a></li>
+                <li><a href="/forecast"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M3 3a1 1 0 000 2v8a2 2 0 002 2h2.586l-1.293 1.293a1 1 0 101.414 1.414L10 15.414l2.293 2.293a1 1 0 001.414-1.414L12.414 15H15a2 2 0 002-2V5a1 1 0 100-2H3zm11.707 4.707a1 1 0 00-1.414-1.414L10 9.586 8.707 8.293a1 1 0 00-1.414 0l-2 2a1 1 0 101.414 1.414L8 10.414l1.293 1.293a1 1 0 001.414 0l4-4z"
+                                clip-rule="evenodd" />
+                        </svg> पूर्वानुमान (Forecast)</a></li>
+                <li><a href="/redistribution" class="active"><svg class="nav-icon" viewBox="0 0 20 20"
+                            fill="currentColor">
+                            <path
+                                d="M8 5a1 1 0 100 2h5.586l-1.293 1.293a1 1 0 001.414 1.414l3-3a1 1 0 000-1.414l-3-3a1 1 0 10-1.414 1.414L13.586 5H8zM12 15a1 1 0 100-2H6.414l1.293-1.293a1 1 0 10-1.414-1.414l-3 3a1 1 0 000 1.414l3 3a1 1 0 001.414-1.414L6.414 15H12z" />
+                        </svg> वितरण (Redistribution)</a></li>
+                <li><a href="/alerts"><svg class="nav-icon" viewBox="0 0 20 20" fill="currentColor">
+                            <path fill-rule="evenodd"
+                                d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z"
+                                clip-rule="evenodd" />
+                        </svg> अलर्ट (Alerts)</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <div class="page-header">
+            <div>
+                <h1 style="color: #003366;">Stock Redistribution</h1>
+                <div class="breadcrumbs">Rajasthan > Inventory > Redistribution</div>
+            </div>
+            <button class="btn btn-primary">Run Allocation Algorithm</button>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div style="font-size:12px; color:#666;">SURPLUS LOCATIONS</div>
+                <div class="stat-value" style="color:#059669; font-size:28px;" id="surplus-count">4</div>
+            </div>
+            <div class="stat-card">
+                <div style="font-size:12px; color:#666;">SHORTAGE LOCATIONS</div>
+                <div class="stat-value" style="color:#DC2626; font-size:28px;" id="shortage-count">3</div>
+            </div>
+            <div class="stat-card">
+                <div style="font-size:12px; color:#666;">POTENTIAL SAVINGS</div>
+                <div class="stat-value" style="color:#003366; font-size:28px;" id="total-savings">--</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card-header">
+                <div class="card-title">Inter-District Transfer Plan (अंतर-जिला स्थानांतरण)</div>
+            </div>
+            <div class="card-body" id="redistribution-list"></div>
+        </div>
+    </main>
+
+    <footer class="gov-footer">
+        <div class="footer-bottom">
+            © 2024 Medical & Health Department, Government of Rajasthan.
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', async function () {
+            const response = await fetch('/api/redistribution');
+            const data = await response.json();
+
+            let totalSavings = data.reduce((sum, d) => sum + d.savings, 0);
+            document.getElementById('total-savings').textContent = '₹' + (totalSavings / 1000).toFixed(0) + 'K';
+
+            const container = document.getElementById('redistribution-list');
+            container.innerHTML = data.map((item, idx) => `
+                <div style="border-left: 4px solid #FF9933; background: #FFFBEB; padding: 16px; margin-bottom: 12px; border-radius: 4px;">
+                     <div style="display:flex; justify-content:space-between;">
+                        <div>
+                            <span style="background: ${item.urgency === 'CRITICAL' ? '#DC2626' : '#D97706'}; color:white; padding:2px 6px; border-radius:4px; font-size:11px;">${item.urgency}</span>
+                            <div style="margin-top:8px; font-weight:600; font-size:16px;">${item.medicine}</div>
+                            <div style="font-size:13px; color:#666;">Move <strong>${item.quantity}</strong> units</div>
+                        </div>
+                        <div style="text-align:right;">
+                             <div style="font-weight:600; color:#003366;">${item.from} → ${item.to}</div>
+                             <div style="color:#059669; font-weight:700; margin-top:4px;">Save ₹${(item.savings / 1000).toFixed(1)}K</div>
+                             <button class="btn btn-primary" style="padding:4px 10px; font-size:12px; margin-top:8px;">Approve</button>
+                        </div>
+                     </div>
+                </div>
+            `).join('');
+        });
+    </script>
+</body>
+
+</html>
